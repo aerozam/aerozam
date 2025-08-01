@@ -16,7 +16,7 @@ public class LoginPage {
     }
 
     // Corrected Web elements
-    @FindBy(id = "email")
+    @FindBy(id = "emails")
     WebElement emailField;
 
     @FindBy(id = "password")
